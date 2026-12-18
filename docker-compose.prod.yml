@@ -1,0 +1,21 @@
+# Production override for Docker Compose: enforces strict secrets & disables demo seeding.
+# Usage: docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+services:
+  postgres:
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in production}
+
+  backend:
+    environment:
+      ENVIRONMENT: production
+      ALLOW_DEMO_SEED: "false"
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?JWT_SECRET_KEY must be set in production}
+      CORS_ORIGINS: ${CORS_ORIGINS:?CORS_ORIGINS must be set to explicit HTTPS origins}
+      DATABASE_URL: postgresql+psycopg://opstwin:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}@postgres:5432/opstwin
+
+  worker:
+    environment:
+      ENVIRONMENT: production
+      ALLOW_DEMO_SEED: "false"
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?JWT_SECRET_KEY must be set in production}
+      DATABASE_URL: postgresql+psycopg://opstwin:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}@postgres:5432/opstwin

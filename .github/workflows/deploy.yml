@@ -1,0 +1,87 @@
+name: OpsTwin AI Deploy (Staging & Approval-Gated Production)
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_environment:
+        description: "Target deployment environment"
+        required: true
+        default: "staging"
+        type: choice
+        options:
+          - staging
+          - production
+
+jobs:
+  pre-deploy-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Security & configuration validation
+        run: |
+          python scripts/security_check.py
+          docker compose -f docker-compose.yml config -q
+
+  deploy-staging:
+    runs-on: ubuntu-latest
+    needs: [pre-deploy-validation]
+    if: ${{ inputs.target_environment == 'staging' }}
+    environment: staging
+    steps:
+      - uses: actions/checkout@v4
+      - name: Trigger Infriqa Studio / Managed Deployment (when webhook secret configured)
+        env:
+          INFRIQA_DEPLOY_WEBHOOK_URL: ${{ secrets.INFRIQA_DEPLOY_WEBHOOK_URL }}
+          INFRIQA_DEPLOY_TOKEN: ${{ secrets.INFRIQA_DEPLOY_TOKEN }}
+        run: |
+          if [ -z "$INFRIQA_DEPLOY_WEBHOOK_URL" ]; then
+            echo "INFRIQA_DEPLOY_WEBHOOK_URL secret is not configured. Connect this GitHub repository in Infriqa Studio (https://infriqa.ai) for AST-based deployment approval."
+            exit 1
+          fi
+          curl -fsSL -X POST "$INFRIQA_DEPLOY_WEBHOOK_URL" \
+            -H "Authorization: Bearer $INFRIQA_DEPLOY_TOKEN" \
+            -H "Content-Type: application/json" \
+            -d "{\"ref\":\"${GITHUB_SHA}\",\"environment\":\"staging\"}"
+      - name: Post-Deployment Smoke Tests
+        env:
+          DEPLOYED_API_URL: ${{ vars.STAGING_API_URL }}
+          DEPLOYED_WEB_URL: ${{ vars.STAGING_WEB_URL }}
+        run: |
+          curl -fsS "${DEPLOYED_API_URL}/health"
+          curl -fsS "${DEPLOYED_API_URL}/ready"
+          curl -fsS "${DEPLOYED_API_URL}/metrics" | grep -q "opstwin_http_requests_total"
+          curl -fsS -o /dev/null "${DEPLOYED_WEB_URL}/"
+
+  deploy-production:
+    runs-on: ubuntu-latest
+    needs: [pre-deploy-validation]
+    if: ${{ inputs.target_environment == 'production' }}
+    # Requires GitHub Environment manual reviewer approval before executing production rollout
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify production secret presence
+        env:
+          INFRIQA_DEPLOY_WEBHOOK_URL: ${{ secrets.INFRIQA_DEPLOY_WEBHOOK_URL }}
+          INFRIQA_DEPLOY_TOKEN: ${{ secrets.INFRIQA_DEPLOY_TOKEN }}
+        run: |
+          if [ -z "$INFRIQA_DEPLOY_WEBHOOK_URL" ]; then
+            echo "INFRIQA_DEPLOY_WEBHOOK_URL secret is not configured. Complete Infriqa Studio GitHub App connection before running production deployment."
+            exit 1
+          fi
+          curl -fsSL -X POST "$INFRIQA_DEPLOY_WEBHOOK_URL" \
+            -H "Authorization: Bearer $INFRIQA_DEPLOY_TOKEN" \
+            -H "Content-Type: application/json" \
+            -d "{\"ref\":\"${GITHUB_SHA}\",\"environment\":\"production\"}"
+      - name: Post-Deployment Production Smoke Tests
+        env:
+          DEPLOYED_API_URL: ${{ vars.PRODUCTION_API_URL }}
+          DEPLOYED_WEB_URL: ${{ vars.PRODUCTION_WEB_URL }}
+        run: |
+          curl -fsS "${DEPLOYED_API_URL}/health"
+          curl -fsS "${DEPLOYED_API_URL}/ready"
+          curl -fsS "${DEPLOYED_API_URL}/metrics" | grep -q "opstwin_database_connected 1.0"
+          curl -fsS -o /dev/null "${DEPLOYED_WEB_URL}/"
