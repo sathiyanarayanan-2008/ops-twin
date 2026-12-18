@@ -40,6 +40,6 @@ OpsTwin AI implements the complete **Design → Build → Operate** engineering 
 - **Evidence Package**: Organized under `evidence/` (`deployment/`, `monitoring/`, `benchmarks/`, `incidents/`, `recovery/`, `security/`, `tests/`, `screenshots/`).
 
 ## Submission Links
-- **Public GitHub Repository URL**: `PENDING — Push local repository and insert authorized GitHub URL`
+- **Public GitHub Repository URL**: https://github.com/sathiyanarayanan-2008/ops-twin
 - **Live Deployment URL**: `PENDING — Complete Infriqa Studio deployment using docs/INFRIQA_DEPLOYMENT.md (currently verified on local staging-equivalent stack)`
 - **Demo Video URL**: `PENDING — Record walkthrough using docs/FINAL_DEMO_SCRIPT.md`

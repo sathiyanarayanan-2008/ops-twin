@@ -199,7 +199,7 @@ All 13 Chromium screenshots are available in [evidence/screenshots/](evidence/sc
 - **Rate Limiting**: In-memory per-process limiter; use Redis for multi-replica production scaling.
 - **Docker / Postgres**: Verified via Alembic + SQLite locally; Docker Compose & live PostgreSQL 16 execution require a host Docker daemon.
 - **Pending Submission URLs**:
-  - Public GitHub Repository URL: `PENDING (awaiting remote repository URL)`
+  - Public GitHub Repository URL: https://github.com/sathiyanarayanan-2008/ops-twin
   - Live Infriqa Deployment URL: `PENDING (awaiting Infriqa Studio rollout)`
   - Walkthrough Demo Video URL: `PENDING (script ready in docs/FINAL_DEMO_SCRIPT.md)`
 
