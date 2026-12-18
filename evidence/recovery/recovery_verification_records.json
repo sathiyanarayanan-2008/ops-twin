@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-18T03:50:56.846374+00:00",
+  "recovery_approvals": [
+    {
+      "id": 2,
+      "service_slug": "lab-db-service",
+      "action_type": "disable_simulated_fault",
+      "status": "executed",
+      "reason": "Clear verified http_503 fault after 6-agent investigation",
+      "decided_at": "2026-12-18T03:50:14.475257"
+    },
+    {
+      "id": 1,
+      "service_slug": "lab-api-gateway",
+      "action_type": "disable_simulated_fault",
+      "status": "executed",
+      "reason": "Clear verified latency_delay fault after 6-agent investigation",
+      "decided_at": "2026-12-18T03:47:59.653205"
+    }
+  ],
+  "recovery_actions": [
+    {
+      "id": 2,
+      "service": "lab-db-service",
+      "approval_id": 2,
+      "action_type": "disable_simulated_fault",
+      "status": "completed",
+      "verification_passed": true,
+      "pre_check": {
+        "is_up": false,
+        "latency_ms": 31.34,
+        "error_rate_pct": 37.5,
+        "timestamp": "2026-12-18T03:50:15.133546"
+      },
+      "post_check": {
+        "is_up": true,
+        "latency_ms": 36.88,
+        "error_rate_pct": 0.0,
+        "timestamp": "2026-12-18T03:50:16.492393"
+      },
+      "details": "Cleared simulated fault on allowlisted lab service lab-db-service.",
+      "executed_at": "2026-12-18T03:50:16.506307"
+    },
+    {
+      "id": 1,
+      "service": "lab-api-gateway",
+      "approval_id": 1,
+      "action_type": "disable_simulated_fault",
+      "status": "completed",
+      "verification_passed": true,
+      "pre_check": {
+        "is_up": true,
+        "latency_ms": 745.24,
+        "error_rate_pct": 0.0,
+        "timestamp": "2026-12-18T03:48:01.398324"
+      },
+      "post_check": {
+        "is_up": true,
+        "latency_ms": 43.25,
+        "error_rate_pct": 0.0,
+        "timestamp": "2026-12-18T03:48:03.410567"
+      },
+      "details": "Cleared simulated fault on allowlisted lab service lab-api-gateway.",
+      "executed_at": "2026-12-18T03:48:03.445530"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "verified_at_utc": "2026-12-18T05:15:57.125278+00:00",
+  "environment": "local-staging-equivalent",
+  "frontend_status": 200,
+  "backend_health": {
+    "status": "healthy",
+    "service": "opstwin-control-api",
+    "uptime_seconds": 0.6,
+    "timestamp": "2026-12-18T05:15:55.892048+00:00"
+  },
+  "backend_ready": {
+    "ready": true,
+    "database": "connected",
+    "timestamp": "2026-12-18T05:15:56.115969+00:00"
+  },
+  "auth_capabilities": {
+    "demo_login_enabled": true,
+    "environment": "staging"
+  },
+  "polled_services_count": 4,
+  "twin_nodes_count": 4,
+  "investigation_mode": "deterministic_rules",
+  "prometheus_metrics_present": {
+    "http_requests": true,
+    "service_up": true,
+    "service_cpu": true,
+    "service_memory": true,
+    "database_connected": true,
+    "ai_provider_configured": true,
+    "agent_duration": true,
+    "deployment_healthy": true
+  }
+}

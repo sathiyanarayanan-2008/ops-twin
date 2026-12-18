@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<rect width="100%" height="100%" rx="16" fill="#060d1f"/>
+<text x="36" y="38" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Control Plane Service Latency Percentiles (Overall)</text>
+<text x="36" y="60" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Measured across 240 live telemetry samples</text>
+<line x1="70" y1="275" x2="690" y2="275" stroke="#334155" stroke-width="1.5"/>
+<rect x="142.5" y="265.8" width="110" height="9.2" rx="8" fill="#22d3ee"/>
+<text x="197.5" y="257.8" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">40.27 ms</text>
+<text x="197.5" y="297" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12">P50</text>
+<rect x="325.0" y="257.2" width="110" height="17.8" rx="8" fill="#3b82f6"/>
+<text x="380.0" y="249.2" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">77.76 ms</text>
+<text x="380.0" y="297" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12">P95</text>
+<rect x="507.5" y="105.0" width="110" height="170.0" rx="8" fill="#8b5cf6"/>
+<text x="562.5" y="97.0" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">742.41 ms</text>
+<text x="562.5" y="297" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12">P99</text>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "before": {
+    "phase": "before",
+    "poll_iterations": 10,
+    "poll_avg_ms": 2367.47,
+    "poll_min_ms": 839.08,
+    "poll_max_ms": 3551.58,
+    "twin_iterations": 20,
+    "twin_avg_ms": 6.47,
+    "agent_pipeline_context_bytes": 7128,
+    "agent_pipeline_estimated_tokens": 1782
+  },
+  "after": {
+    "phase": "after",
+    "poll_iterations": 10,
+    "poll_avg_ms": 1121.51,
+    "poll_min_ms": 1041.64,
+    "poll_max_ms": 1271.63,
+    "twin_iterations": 20,
+    "twin_avg_ms": 6.54,
+    "agent_pipeline_context_bytes": 3056,
+    "agent_pipeline_estimated_tokens": 764
+  },
+  "improvements": {
+    "poll_avg_reduction_pct": 52.63,
+    "poll_max_reduction_pct": 64.2,
+    "agent_prompt_token_reduction_pct": 57.13,
+    "twin_sql_queries_before": 10,
+    "twin_sql_queries_after": 4
+  }
+}

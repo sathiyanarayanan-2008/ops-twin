@@ -1,0 +1,11 @@
+{
+  "phase": "after",
+  "poll_iterations": 10,
+  "poll_avg_ms": 1121.51,
+  "poll_min_ms": 1041.64,
+  "poll_max_ms": 1271.63,
+  "twin_iterations": 20,
+  "twin_avg_ms": 6.54,
+  "agent_pipeline_context_bytes": 3056,
+  "agent_pipeline_estimated_tokens": 764
+}

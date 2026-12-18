@@ -1,0 +1,272 @@
+{
+  "generated_at_utc": "2026-12-18T03:50:56.853578+00:00",
+  "analytics": {
+    "project_id": 1,
+    "summary": {
+      "total_samples": 240,
+      "availability_pct": 97.08,
+      "p50_latency_ms": 40.27,
+      "p95_latency_ms": 77.76,
+      "p99_latency_ms": 742.41,
+      "avg_error_rate_pct": 2.73
+    },
+    "cost_estimation": {
+      "billing_data_available": false,
+      "pricing_basis": "ESTIMATED_FROM_USER_SUPPLIED_RATES",
+      "cpu_hourly_rate_usd": 0.045,
+      "mem_gb_hourly_rate_usd": 0.008,
+      "estimated_hourly_total_usd": 0.04249,
+      "estimated_monthly_total_usd": 31.02,
+      "disclaimer": "Cloud billing APIs are not connected; monetary figures are estimates computed from measured CPU/memory consumption and user-supplied hourly unit rates, not invoiced cloud savings."
+    },
+    "services": [
+      {
+        "service_id": 1,
+        "service_slug": "lab-api-gateway",
+        "service_name": "Lab API Gateway",
+        "sample_count": 62,
+        "availability_pct": 100.0,
+        "p50_latency_ms": 39.38,
+        "p95_latency_ms": 742.11,
+        "p99_latency_ms": 743.92,
+        "avg_error_rate_pct": 4.11,
+        "avg_throughput_rps": 0.377,
+        "avg_cpu_pct": 13.79,
+        "avg_memory_mb": 63.82,
+        "estimated_hourly_cost_usd": 0.0067
+      },
+      {
+        "service_id": 2,
+        "service_slug": "lab-backend-worker",
+        "service_name": "Lab Backend Worker",
+        "sample_count": 58,
+        "availability_pct": 100.0,
+        "p50_latency_ms": 40.11,
+        "p95_latency_ms": 51.21,
+        "p99_latency_ms": 58.38,
+        "avg_error_rate_pct": 4.38,
+        "avg_throughput_rps": 0.364,
+        "avg_cpu_pct": 13.89,
+        "avg_memory_mb": 62.56,
+        "estimated_hourly_cost_usd": 0.00674
+      },
+      {
+        "service_id": 3,
+        "service_slug": "lab-db-service",
+        "service_name": "Lab DB Service",
+        "sample_count": 62,
+        "availability_pct": 88.71,
+        "p50_latency_ms": 40.41,
+        "p95_latency_ms": 96.3,
+        "p99_latency_ms": 159.52,
+        "avg_error_rate_pct": 2.37,
+        "avg_throughput_rps": 0.535,
+        "avg_cpu_pct": 0.48,
+        "avg_memory_mb": 56.19,
+        "estimated_hourly_cost_usd": 0.00065
+      },
+      {
+        "service_id": 4,
+        "service_slug": "opstwin-control-api",
+        "service_name": "OpsTwin Control API",
+        "sample_count": 58,
+        "availability_pct": 100.0,
+        "p50_latency_ms": 40.94,
+        "p95_latency_ms": 54.88,
+        "p99_latency_ms": 60.06,
+        "avg_error_rate_pct": 0.0,
+        "avg_throughput_rps": null,
+        "avg_cpu_pct": 61.3,
+        "avg_memory_mb": 104.42,
+        "estimated_hourly_cost_usd": 0.0284
+      }
+    ],
+    "recommendations": [
+      {
+        "service_slug": "lab-api-gateway",
+        "category": "latency_slo",
+        "severity": "warning",
+        "message": "lab-api-gateway P95 latency (742.11 ms) exceeds threshold (250.0 ms); investigate downstream calls or add caching."
+      },
+      {
+        "service_slug": "lab-db-service",
+        "category": "right_sizing",
+        "severity": "info",
+        "message": "lab-db-service averaged 0.48% CPU across 62 samples; candidate for smaller compute profile or scale-to-zero during idle windows."
+      },
+      {
+        "service_slug": "lab-db-service",
+        "category": "reliability",
+        "severity": "high",
+        "message": "lab-db-service measured availability is 88.71% across 62 samples."
+      }
+    ],
+    "latest_benchmark_comparison": null
+  },
+  "latency_experiment_summary": {
+    "experiment": "latency_delay",
+    "target_service": "lab-api-gateway",
+    "started_at": "2026-12-18T03:45:57.504105+00:00",
+    "completed_at": "2026-12-18T03:48:39.771878+00:00",
+    "simulation_id": 1,
+    "anomalies_detected": [
+      {
+        "metric_name": "latency_ms",
+        "severity": "critical",
+        "observed_value": 742.05,
+        "baseline_value": 45.24,
+        "z_score": 88.01,
+        "confidence": 0.98,
+        "reason": "Latency spike: observed 742.05 vs rolling median 45.24 (robust z-score +88.01, sigma=7.92, n=19).",
+        "evidence": {
+          "sample_count": 19,
+          "baseline_median": 45.24,
+          "robust_sigma": 7.917,
+          "recorded_at": "2026-12-18T03:47:56.363378"
+        }
+      }
+    ],
+    "auto_incident_id": 1,
+    "investigation_mode": "deterministic_rules",
+    "agent_count": 6,
+    "affected_services_in_twin": [
+      "lab-api-gateway",
+      "opstwin-control-api"
+    ],
+    "approval_id": 1,
+    "unapproved_execution_blocked_status": 403,
+    "recovery_verified": true,
+    "stage_timings_ms": {
+      "anomaly_detection_ms": 46.68,
+      "investigation_ms": 74.25,
+      "recovery_ms": 3794.26
+    },
+    "baseline": {
+      "sample_count": 14,
+      "availability_pct": 100.0,
+      "p50_latency_ms": 42.95,
+      "p95_latency_ms": 57.25,
+      "p99_latency_ms": 67.15,
+      "avg_latency_ms": 42.8,
+      "avg_error_rate_pct": 0.0,
+      "avg_throughput_rps": 0.245,
+      "avg_cpu_pct": 13.66,
+      "avg_memory_mb": 60.84
+    },
+    "degraded": {
+      "sample_count": 5,
+      "availability_pct": 100.0,
+      "p50_latency_ms": 742.11,
+      "p95_latency_ms": 742.98,
+      "p99_latency_ms": 743.06,
+      "avg_latency_ms": 741.96,
+      "avg_error_rate_pct": 0.0,
+      "avg_throughput_rps": 0.34,
+      "avg_cpu_pct": 14.34,
+      "avg_memory_mb": 62.52
+    },
+    "recovered": {
+      "sample_count": 10,
+      "availability_pct": 100.0,
+      "p50_latency_ms": 38.33,
+      "p95_latency_ms": 43.08,
+      "p99_latency_ms": 43.38,
+      "avg_latency_ms": 30.49,
+      "avg_error_rate_pct": 0.0,
+      "avg_throughput_rps": 0.387,
+      "avg_cpu_pct": 15.74,
+      "avg_memory_mb": 63.66
+    }
+  },
+  "http503_experiment_summary": {
+    "experiment": "http_503",
+    "target_service": "lab-db-service",
+    "started_at": "2026-12-18T03:48:39.775129+00:00",
+    "completed_at": "2026-12-18T03:50:56.818685+00:00",
+    "simulation_id": 2,
+    "anomalies_detected": [
+      {
+        "metric_name": "availability",
+        "severity": "critical",
+        "observed_value": 0.0,
+        "baseline_value": 89.74,
+        "z_score": -6.0,
+        "confidence": 0.97,
+        "reason": "Service became unavailable while historical availability was 89.7%.",
+        "evidence": {
+          "sample_count": 39,
+          "http_status": 503,
+          "raw_error": "HTTP 503: {\"detail\":\"[LAB_SIMULATION] Service 'lab-db-service' returning simulated HTTP 503.\"}"
+        }
+      },
+      {
+        "metric_name": "error_rate_pct",
+        "severity": "critical",
+        "observed_value": 33.33,
+        "baseline_value": 0.0,
+        "z_score": 33.33,
+        "confidence": 0.98,
+        "reason": "Error rate surge: observed 33.33 vs rolling median 0.00 (robust z-score +33.33, sigma=1.00, n=39).",
+        "evidence": {
+          "sample_count": 39,
+          "baseline_median": 0.0,
+          "robust_sigma": 1.0,
+          "recorded_at": "2026-12-18T03:50:13.650384"
+        }
+      }
+    ],
+    "auto_incident_id": 4,
+    "investigation_mode": "deterministic_rules",
+    "agent_count": 6,
+    "affected_services_in_twin": [
+      "lab-db-service",
+      "lab-api-gateway",
+      "lab-backend-worker",
+      "opstwin-control-api"
+    ],
+    "approval_id": 2,
+    "unapproved_execution_blocked_status": 403,
+    "recovery_verified": true,
+    "stage_timings_ms": {
+      "anomaly_detection_ms": 44.92,
+      "investigation_ms": 34.26,
+      "recovery_ms": 2027.94
+    },
+    "baseline": {
+      "sample_count": 14,
+      "availability_pct": 100.0,
+      "p50_latency_ms": 43.87,
+      "p95_latency_ms": 57.41,
+      "p99_latency_ms": 61.86,
+      "avg_latency_ms": 41.72,
+      "avg_error_rate_pct": 0.0,
+      "avg_throughput_rps": 0.698,
+      "avg_cpu_pct": 0.61,
+      "avg_memory_mb": 56.24
+    },
+    "degraded": {
+      "sample_count": 5,
+      "availability_pct": 0.0,
+      "p50_latency_ms": 33.79,
+      "p95_latency_ms": 37.12,
+      "p99_latency_ms": 37.3,
+      "avg_latency_ms": 32.81,
+      "avg_error_rate_pct": 21.33,
+      "avg_throughput_rps": 0.55,
+      "avg_cpu_pct": 0.42,
+      "avg_memory_mb": 56.85
+    },
+    "recovered": {
+      "sample_count": 10,
+      "availability_pct": 100.0,
+      "p50_latency_ms": 35.1,
+      "p95_latency_ms": 41.35,
+      "p99_latency_ms": 42.19,
+      "avg_latency_ms": 32.8,
+      "avg_error_rate_pct": 0.0,
+      "avg_throughput_rps": 0.618,
+      "avg_cpu_pct": 0.7,
+      "avg_memory_mb": 56.65
+    }
+  }
+}

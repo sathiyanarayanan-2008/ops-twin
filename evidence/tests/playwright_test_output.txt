@@ -1,0 +1,8 @@
+
+Running 2 tests using 1 worker
+
+  ok 1 e2e\opstwin.spec.ts:7:3 › OpsTwin AI Full-Stack E2E Audit & Screenshot Capture › landing page and login flow work without console/page errors (2.5s)
+  ok 2 e2e\opstwin.spec.ts:31:3 › OpsTwin AI Full-Stack E2E Audit & Screenshot Capture › all command center pages, filters, theme toggle, notifications & mobile nav work (9.9s)
+
+  2 passed (14.0s)
+

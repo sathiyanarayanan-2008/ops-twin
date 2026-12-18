@@ -1,0 +1,374 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 10182.0
+python_gc_objects_collected_total{generation="1"} 3397.0
+python_gc_objects_collected_total{generation="2"} 1376.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 284.0
+python_gc_collections_total{generation="1"} 25.0
+python_gc_collections_total{generation="2"} 2.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="10",version="3.12.10"} 1.0
+# HELP opstwin_http_requests_total Total HTTP requests handled by OpsTwin backend
+# TYPE opstwin_http_requests_total counter
+opstwin_http_requests_total{method="GET",path="/health",status_code="200"} 2.0
+opstwin_http_requests_total{method="GET",path="/ready",status_code="200"} 1.0
+opstwin_http_requests_total{method="GET",path="/api/v1/auth/capabilities",status_code="200"} 1.0
+opstwin_http_requests_total{method="POST",path="/api/v1/auth/login",status_code="200"} 1.0
+opstwin_http_requests_total{method="GET",path="/health/telemetry-summary",status_code="200"} 1.0
+opstwin_http_requests_total{method="POST",path="/api/v1/monitoring/projects/1/poll",status_code="200"} 1.0
+opstwin_http_requests_total{method="GET",path="/api/v1/twin/projects/1/graph",status_code="200"} 1.0
+opstwin_http_requests_total{method="POST",path="/api/v1/incidents/projects/1",status_code="201"} 1.0
+opstwin_http_requests_total{method="POST",path="/api/v1/incidents/1/investigate",status_code="200"} 1.0
+# HELP opstwin_http_requests_created Total HTTP requests handled by OpsTwin backend
+# TYPE opstwin_http_requests_created gauge
+opstwin_http_requests_created{method="GET",path="/health",status_code="200"} 1.797570955892048e+09
+opstwin_http_requests_created{method="GET",path="/ready",status_code="200"} 1.797570956115969e+09
+opstwin_http_requests_created{method="GET",path="/api/v1/auth/capabilities",status_code="200"} 1.7975709566679776e+09
+opstwin_http_requests_created{method="POST",path="/api/v1/auth/login",status_code="200"} 1.7975709567389019e+09
+opstwin_http_requests_created{method="GET",path="/health/telemetry-summary",status_code="200"} 1.7975709570222194e+09
+opstwin_http_requests_created{method="POST",path="/api/v1/monitoring/projects/1/poll",status_code="200"} 1.7975709570787413e+09
+opstwin_http_requests_created{method="GET",path="/api/v1/twin/projects/1/graph",status_code="200"} 1.7975709570891998e+09
+opstwin_http_requests_created{method="POST",path="/api/v1/incidents/projects/1",status_code="201"} 1.797570957104129e+09
+opstwin_http_requests_created{method="POST",path="/api/v1/incidents/1/investigate",status_code="200"} 1.7975709571198106e+09
+# HELP opstwin_http_request_duration_seconds HTTP request duration in seconds
+# TYPE opstwin_http_request_duration_seconds histogram
+opstwin_http_request_duration_seconds_bucket{le="0.005",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="0.01",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="0.025",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="0.05",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="0.075",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="0.1",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="0.25",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="0.5",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="0.75",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="1.0",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="2.5",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="5.0",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="7.5",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="10.0",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_count{method="GET",path="/health"} 2.0
+opstwin_http_request_duration_seconds_sum{method="GET",path="/health"} 0.0025209999876096845
+opstwin_http_request_duration_seconds_bucket{le="0.005",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.01",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.025",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.05",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.075",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.1",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.25",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.5",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.75",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="1.0",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="2.5",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="5.0",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="7.5",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="10.0",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_count{method="GET",path="/ready"} 1.0
+opstwin_http_request_duration_seconds_sum{method="GET",path="/ready"} 0.0030399999814108014
+opstwin_http_request_duration_seconds_bucket{le="0.005",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.01",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.025",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.05",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.075",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.1",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.25",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.5",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.75",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="1.0",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="2.5",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="5.0",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="7.5",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="10.0",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_count{method="GET",path="/api/v1/auth/capabilities"} 1.0
+opstwin_http_request_duration_seconds_sum{method="GET",path="/api/v1/auth/capabilities"} 0.0005928999744355679
+opstwin_http_request_duration_seconds_bucket{le="0.005",method="POST",path="/api/v1/auth/login"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.01",method="POST",path="/api/v1/auth/login"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.025",method="POST",path="/api/v1/auth/login"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.05",method="POST",path="/api/v1/auth/login"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.075",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.1",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.25",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.5",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.75",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="1.0",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="2.5",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="5.0",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="7.5",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="10.0",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="+Inf",method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_count{method="POST",path="/api/v1/auth/login"} 1.0
+opstwin_http_request_duration_seconds_sum{method="POST",path="/api/v1/auth/login"} 0.06832409999333322
+opstwin_http_request_duration_seconds_bucket{le="0.005",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.01",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.025",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.05",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.075",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.1",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.25",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.5",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.75",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="1.0",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="2.5",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="5.0",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="7.5",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="10.0",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_count{method="GET",path="/health/telemetry-summary"} 1.0
+opstwin_http_request_duration_seconds_sum{method="GET",path="/health/telemetry-summary"} 0.0009699999936856329
+opstwin_http_request_duration_seconds_bucket{le="0.005",method="POST",path="/api/v1/monitoring/projects/1/poll"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.01",method="POST",path="/api/v1/monitoring/projects/1/poll"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.025",method="POST",path="/api/v1/monitoring/projects/1/poll"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.05",method="POST",path="/api/v1/monitoring/projects/1/poll"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.075",method="POST",path="/api/v1/monitoring/projects/1/poll"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.1",method="POST",path="/api/v1/monitoring/projects/1/poll"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.25",method="POST",path="/api/v1/monitoring/projects/1/poll"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.5",method="POST",path="/api/v1/monitoring/projects/1/poll"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.75",method="POST",path="/api/v1/monitoring/projects/1/poll"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="1.0",method="POST",path="/api/v1/monitoring/projects/1/poll"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="2.5",method="POST",path="/api/v1/monitoring/projects/1/poll"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="5.0",method="POST",path="/api/v1/monitoring/projects/1/poll"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="7.5",method="POST",path="/api/v1/monitoring/projects/1/poll"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="10.0",method="POST",path="/api/v1/monitoring/projects/1/poll"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="+Inf",method="POST",path="/api/v1/monitoring/projects/1/poll"} 1.0
+opstwin_http_request_duration_seconds_count{method="POST",path="/api/v1/monitoring/projects/1/poll"} 1.0
+opstwin_http_request_duration_seconds_sum{method="POST",path="/api/v1/monitoring/projects/1/poll"} 0.3458779999637045
+opstwin_http_request_duration_seconds_bucket{le="0.005",method="GET",path="/api/v1/twin/projects/1/graph"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.01",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.025",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.05",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.075",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.1",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.25",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.5",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.75",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="1.0",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="2.5",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="5.0",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="7.5",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="10.0",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_count{method="GET",path="/api/v1/twin/projects/1/graph"} 1.0
+opstwin_http_request_duration_seconds_sum{method="GET",path="/api/v1/twin/projects/1/graph"} 0.0063810000428929925
+opstwin_http_request_duration_seconds_bucket{le="0.005",method="POST",path="/api/v1/incidents/projects/1"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.01",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.025",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.05",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.075",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.1",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.25",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.5",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.75",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="1.0",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="2.5",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="5.0",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="7.5",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="10.0",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="+Inf",method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_count{method="POST",path="/api/v1/incidents/projects/1"} 1.0
+opstwin_http_request_duration_seconds_sum{method="POST",path="/api/v1/incidents/projects/1"} 0.008291699981782585
+opstwin_http_request_duration_seconds_bucket{le="0.005",method="POST",path="/api/v1/incidents/1/investigate"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.01",method="POST",path="/api/v1/incidents/1/investigate"} 0.0
+opstwin_http_request_duration_seconds_bucket{le="0.025",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.05",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.075",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.1",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.25",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.5",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="0.75",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="1.0",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="2.5",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="5.0",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="7.5",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="10.0",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_bucket{le="+Inf",method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_count{method="POST",path="/api/v1/incidents/1/investigate"} 1.0
+opstwin_http_request_duration_seconds_sum{method="POST",path="/api/v1/incidents/1/investigate"} 0.01517309999326244
+# HELP opstwin_http_request_duration_seconds_created HTTP request duration in seconds
+# TYPE opstwin_http_request_duration_seconds_created gauge
+opstwin_http_request_duration_seconds_created{method="GET",path="/health"} 1.797570955892048e+09
+opstwin_http_request_duration_seconds_created{method="GET",path="/ready"} 1.797570956115969e+09
+opstwin_http_request_duration_seconds_created{method="GET",path="/api/v1/auth/capabilities"} 1.7975709566679776e+09
+opstwin_http_request_duration_seconds_created{method="POST",path="/api/v1/auth/login"} 1.7975709567389019e+09
+opstwin_http_request_duration_seconds_created{method="GET",path="/health/telemetry-summary"} 1.7975709570222194e+09
+opstwin_http_request_duration_seconds_created{method="POST",path="/api/v1/monitoring/projects/1/poll"} 1.7975709570787413e+09
+opstwin_http_request_duration_seconds_created{method="GET",path="/api/v1/twin/projects/1/graph"} 1.7975709570891998e+09
+opstwin_http_request_duration_seconds_created{method="POST",path="/api/v1/incidents/projects/1"} 1.797570957104129e+09
+opstwin_http_request_duration_seconds_created{method="POST",path="/api/v1/incidents/1/investigate"} 1.797570957121625e+09
+# HELP opstwin_monitored_service_up Current availability status (1=up, 0=down) for monitored services
+# TYPE opstwin_monitored_service_up gauge
+opstwin_monitored_service_up{environment="lab",service_slug="lab-api-gateway"} 1.0
+opstwin_monitored_service_up{environment="lab",service_slug="lab-backend-worker"} 1.0
+opstwin_monitored_service_up{environment="lab",service_slug="lab-db-service"} 1.0
+opstwin_monitored_service_up{environment="app",service_slug="opstwin-control-api"} 1.0
+# HELP opstwin_monitored_service_latency_ms Latest measured HTTP latency in milliseconds
+# TYPE opstwin_monitored_service_latency_ms gauge
+opstwin_monitored_service_latency_ms{service_slug="lab-api-gateway"} 53.5
+opstwin_monitored_service_latency_ms{service_slug="lab-backend-worker"} 55.95
+opstwin_monitored_service_latency_ms{service_slug="lab-db-service"} 57.01
+opstwin_monitored_service_latency_ms{service_slug="opstwin-control-api"} 17.66
+# HELP opstwin_monitored_service_cpu_pct Latest measured CPU utilization percentage
+# TYPE opstwin_monitored_service_cpu_pct gauge
+opstwin_monitored_service_cpu_pct{service_slug="lab-api-gateway"} 2.2
+opstwin_monitored_service_cpu_pct{service_slug="lab-backend-worker"} 1.6
+opstwin_monitored_service_cpu_pct{service_slug="lab-db-service"} 1.6
+opstwin_monitored_service_cpu_pct{service_slug="opstwin-control-api"} 72.6
+# HELP opstwin_monitored_service_memory_mb Latest measured RSS memory consumption in MB
+# TYPE opstwin_monitored_service_memory_mb gauge
+opstwin_monitored_service_memory_mb{service_slug="lab-api-gateway"} 55.12
+opstwin_monitored_service_memory_mb{service_slug="lab-backend-worker"} 55.31
+opstwin_monitored_service_memory_mb{service_slug="lab-db-service"} 54.74
+opstwin_monitored_service_memory_mb{service_slug="opstwin-control-api"} 94.28
+# HELP opstwin_monitored_service_error_rate_pct Latest measured HTTP error rate percentage
+# TYPE opstwin_monitored_service_error_rate_pct gauge
+opstwin_monitored_service_error_rate_pct{service_slug="lab-api-gateway"} 0.0
+opstwin_monitored_service_error_rate_pct{service_slug="lab-backend-worker"} 0.0
+opstwin_monitored_service_error_rate_pct{service_slug="lab-db-service"} 0.0
+opstwin_monitored_service_error_rate_pct{service_slug="opstwin-control-api"} 0.0
+# HELP opstwin_monitored_service_throughput_rps Latest measured request throughput in requests/second
+# TYPE opstwin_monitored_service_throughput_rps gauge
+opstwin_monitored_service_throughput_rps{service_slug="lab-api-gateway"} 0.017
+opstwin_monitored_service_throughput_rps{service_slug="lab-backend-worker"} 0.017
+opstwin_monitored_service_throughput_rps{service_slug="lab-db-service"} 0.017
+# HELP opstwin_database_connected Database connectivity health (1=connected, 0=disconnected)
+# TYPE opstwin_database_connected gauge
+opstwin_database_connected 1.0
+# HELP opstwin_ai_provider_configured Whether external AI provider credentials are configured (1=yes, 0=deterministic fallback)
+# TYPE opstwin_ai_provider_configured gauge
+opstwin_ai_provider_configured{provider="none"} 0.0
+# HELP opstwin_ai_provider_calls_total Total AI investigation calls by provider and outcome
+# TYPE opstwin_ai_provider_calls_total counter
+opstwin_ai_provider_calls_total{outcome="deterministic_default",provider="none"} 6.0
+# HELP opstwin_ai_provider_calls_created Total AI investigation calls by provider and outcome
+# TYPE opstwin_ai_provider_calls_created gauge
+opstwin_ai_provider_calls_created{outcome="deterministic_default",provider="none"} 1.7975709571053047e+09
+# HELP opstwin_agent_execution_duration_seconds Execution duration of individual specialized investigation agents
+# TYPE opstwin_agent_execution_duration_seconds histogram
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="0.005"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="0.01"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="0.025"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="0.05"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="0.075"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="0.1"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="0.25"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="0.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="0.75"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="1.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="2.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="5.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="7.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="10.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Observer Agent",execution_mode="deterministic_rules",le="+Inf"} 1.0
+opstwin_agent_execution_duration_seconds_count{agent_name="Observer Agent",execution_mode="deterministic_rules"} 1.0
+opstwin_agent_execution_duration_seconds_sum{agent_name="Observer Agent",execution_mode="deterministic_rules"} 5.099980626255274e-06
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="0.005"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="0.01"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="0.025"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="0.05"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="0.075"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="0.1"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="0.25"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="0.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="0.75"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="1.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="2.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="5.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="7.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="10.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Detective Agent",execution_mode="deterministic_rules",le="+Inf"} 1.0
+opstwin_agent_execution_duration_seconds_count{agent_name="Detective Agent",execution_mode="deterministic_rules"} 1.0
+opstwin_agent_execution_duration_seconds_sum{agent_name="Detective Agent",execution_mode="deterministic_rules"} 2.400018274784088e-06
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="0.005"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="0.01"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="0.025"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="0.05"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="0.075"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="0.1"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="0.25"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="0.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="0.75"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="1.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="2.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="5.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="7.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="10.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Impact Agent",execution_mode="deterministic_rules",le="+Inf"} 1.0
+opstwin_agent_execution_duration_seconds_count{agent_name="Impact Agent",execution_mode="deterministic_rules"} 1.0
+opstwin_agent_execution_duration_seconds_sum{agent_name="Impact Agent",execution_mode="deterministic_rules"} 1.00000761449337e-06
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="0.005"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="0.01"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="0.025"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="0.05"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="0.075"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="0.1"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="0.25"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="0.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="0.75"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="1.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="2.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="5.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="7.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="10.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Recovery Agent",execution_mode="deterministic_rules",le="+Inf"} 1.0
+opstwin_agent_execution_duration_seconds_count{agent_name="Recovery Agent",execution_mode="deterministic_rules"} 1.0
+opstwin_agent_execution_duration_seconds_sum{agent_name="Recovery Agent",execution_mode="deterministic_rules"} 8.00006091594696e-07
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="0.005"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="0.01"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="0.025"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="0.05"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="0.075"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="0.1"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="0.25"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="0.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="0.75"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="1.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="2.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="5.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="7.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="10.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="FinOps Agent",execution_mode="deterministic_rules",le="+Inf"} 1.0
+opstwin_agent_execution_duration_seconds_count{agent_name="FinOps Agent",execution_mode="deterministic_rules"} 1.0
+opstwin_agent_execution_duration_seconds_sum{agent_name="FinOps Agent",execution_mode="deterministic_rules"} 1.200009137392044e-06
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="0.005"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="0.01"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="0.025"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="0.05"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="0.075"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="0.1"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="0.25"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="0.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="0.75"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="1.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="2.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="5.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="7.5"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="10.0"} 1.0
+opstwin_agent_execution_duration_seconds_bucket{agent_name="Verification Agent",execution_mode="deterministic_rules",le="+Inf"} 1.0
+opstwin_agent_execution_duration_seconds_count{agent_name="Verification Agent",execution_mode="deterministic_rules"} 1.0
+opstwin_agent_execution_duration_seconds_sum{agent_name="Verification Agent",execution_mode="deterministic_rules"} 1.100008375942707e-06
+# HELP opstwin_agent_execution_duration_seconds_created Execution duration of individual specialized investigation agents
+# TYPE opstwin_agent_execution_duration_seconds_created gauge
+opstwin_agent_execution_duration_seconds_created{agent_name="Observer Agent",execution_mode="deterministic_rules"} 1.7975709571053047e+09
+opstwin_agent_execution_duration_seconds_created{agent_name="Detective Agent",execution_mode="deterministic_rules"} 1.7975709571053047e+09
+opstwin_agent_execution_duration_seconds_created{agent_name="Impact Agent",execution_mode="deterministic_rules"} 1.7975709571053047e+09
+opstwin_agent_execution_duration_seconds_created{agent_name="Recovery Agent",execution_mode="deterministic_rules"} 1.7975709571053047e+09
+opstwin_agent_execution_duration_seconds_created{agent_name="FinOps Agent",execution_mode="deterministic_rules"} 1.7975709571053047e+09
+opstwin_agent_execution_duration_seconds_created{agent_name="Verification Agent",execution_mode="deterministic_rules"} 1.7975709571053047e+09
+# HELP opstwin_deployment_healthy Control-plane deployment health status (1=healthy, 0=unhealthy)
+# TYPE opstwin_deployment_healthy gauge
+opstwin_deployment_healthy{environment="staging",version="1.0.0"} 1.0
+# HELP opstwin_anomalies_detected_total Total statistical anomalies detected
+# TYPE opstwin_anomalies_detected_total counter
+# HELP opstwin_simulations_run_total Total controlled failure simulations executed
+# TYPE opstwin_simulations_run_total counter
+# HELP opstwin_recovery_actions_total Total recovery actions executed
+# TYPE opstwin_recovery_actions_total counter

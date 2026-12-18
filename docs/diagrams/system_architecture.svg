@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="100%" stop-color="#0c1736"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+  <rect width="960" height="440" rx="18" fill="url(#bg)"/>
+  <text x="36" y="42" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">OpsTwin AI — Production Architecture (Team Hackers | Infriqa 2026)</text>
+  <text x="36" y="64" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Design (React Flow + Three.js Twin) → Build (FastAPI + 6 AI Agents + PostgreSQL) → Operate (Lab + Recovery + Evidence)</text>
+
+  <!-- Frontend -->
+  <rect x="40" y="105" width="210" height="120" rx="14" fill="#0f172a" stroke="#3b82f6" stroke-width="2"/>
+  <text x="145" y="138" text-anchor="middle" fill="#60a5fa" font-family="Segoe UI, Arial" font-size="14" font-weight="700">Next.js 14 Frontend</text>
+  <text x="145" y="162" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">12 Pages • Liquid Glass</text>
+  <text x="145" y="182" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">React Flow + Three.js 3D</text>
+  <text x="145" y="202" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, Arial" font-size="11">Port 3000</text>
+
+  <!-- Backend -->
+  <rect x="330" y="95" width="260" height="145" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+  <text x="460" y="128" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, Arial" font-size="14" font-weight="700">FastAPI Control Plane</text>
+  <text x="460" y="152" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">JWT RBAC • SSRF Guard • WS</text>
+  <text x="460" y="172" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">MAD Anomaly • 6-Agent Pipeline</text>
+  <text x="460" y="192" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">Human-Gated Recovery • /metrics</text>
+  <text x="460" y="216" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, Arial" font-size="11">Port 8000</text>
+
+  <!-- Worker -->
+  <rect x="330" y="280" width="260" height="105" rx="14" fill="#0f172a" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="460" y="312" text-anchor="middle" fill="#a78bfa" font-family="Segoe UI, Arial" font-size="14" font-weight="700">Background Worker</text>
+  <text x="460" y="335" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">Concurrent Polls • Anomaly Sweeps</text>
+  <text x="460" y="355" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">Auto-Cleanup • Graceful SIGTERM</text>
+
+  <!-- Postgres -->
+  <rect x="40" y="280" width="210" height="105" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <text x="145" y="315" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial" font-size="14" font-weight="700">PostgreSQL 16</text>
+  <text x="145" y="338" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">16 Tables • Alembic Migrations</text>
+  <text x="145" y="358" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">Pooled SQLAlchemy • Port 5432</text>
+
+  <!-- AI + Lab -->
+  <rect x="675" y="95" width="245" height="115" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+  <text x="797" y="128" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial" font-size="14" font-weight="700">AI Orchestration Layer</text>
+  <text x="797" y="152" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">Gemini / OpenAI-Compatible API</text>
+  <text x="797" y="172" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">Explicit Deterministic Fallback</text>
+  <text x="797" y="192" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial" font-size="11">Role-Sliced Context • Prompt Guard</text>
+
+  <rect x="675" y="255" width="245" height="130" rx="14" fill="#0f172a" stroke="#f43f5e" stroke-width="2"/>
+  <text x="797" y="286" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial" font-size="14" font-weight="700">Isolated Lab Sandbox</text>
+  <text x="797" y="310" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">lab-api-gateway (:9101)</text>
+  <text x="797" y="330" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">lab-backend-worker (:9102)</text>
+  <text x="797" y="350" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11">lab-db-service (:9103)</text>
+  <text x="797" y="370" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial" font-size="10">Allowlist-Restricted Bounded Faults</text>
+
+  <!-- Arrows -->
+  <line x1="250" y1="165" x2="326" y2="165" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="330" y1="205" x2="250" y2="295" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="330" y1="332" x2="254" y2="332" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="590" y1="150" x2="671" y2="150" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="590" y1="210" x2="671" y2="290" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="590" y1="332" x2="671" y2="332" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>
